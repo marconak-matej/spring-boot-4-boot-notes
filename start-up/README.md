@@ -1,6 +1,6 @@
 # Startup Module
 
-The startup module demonstrates the **Spring Boot 4.1 application startup lifecycle**, showcasing the precise order in which initialization hooks, callbacks, event listeners, and runners are invoked during application bootstrap.
+The startup module demonstrates the **Spring Boot 4.2 application startup lifecycle**, showcasing the precise order in which initialization hooks, callbacks, event listeners, and runners are invoked during application bootstrap.
 
 ## Features
 
@@ -20,7 +20,7 @@ The startup module demonstrates the **Spring Boot 4.1 application startup lifecy
 
 ## Technology Stack
 
-- **Spring Boot 4.1.0** - Application framework
+- **Spring Boot 4.2.0** - Application framework
 - **Java 21** - Runtime
 - **Spring WebMVC** - Web support
 

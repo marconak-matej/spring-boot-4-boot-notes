@@ -1,6 +1,6 @@
 # HTTP GET Module
 
-The http-get module demonstrates **4 different ways to handle HTTP GET requests** in Spring Boot 4.1 — from the standard annotation-driven controllers to programmatic functional endpoints, raw servlet registration, and Spring Cloud Function.
+The http-get module demonstrates **4 different ways to handle HTTP GET requests** in Spring Boot 4.2 — from the standard annotation-driven controllers to programmatic functional endpoints, raw servlet registration, and Spring Cloud Function.
 
 ## Features
 
@@ -11,7 +11,7 @@ The http-get module demonstrates **4 different ways to handle HTTP GET requests*
 
 ## Technology Stack
 
-- **Spring Boot 4.1.0** - Application framework
+- **Spring Boot 4.2.0** - Application framework
 - **Java 25** - Runtime
 - **Spring WebMVC** - Web support
 

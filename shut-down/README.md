@@ -1,6 +1,6 @@
 # Shutdown Module
 
-The shutdown module demonstrates the **Spring Boot 4.1 application shutdown lifecycle**, showcasing the precise order in which destruction hooks, callbacks, event listeners, and lifecycle methods are invoked during application teardown.
+The shutdown module demonstrates the **Spring Boot 4.2 application shutdown lifecycle**, showcasing the precise order in which destruction hooks, callbacks, event listeners, and lifecycle methods are invoked during application teardown.
 
 ## Features
 
@@ -13,7 +13,7 @@ The shutdown module demonstrates the **Spring Boot 4.1 application shutdown life
 
 ## Technology Stack
 
-- **Spring Boot 4.1.0** - Application framework
+- **Spring Boot 4.2.0** - Application framework
 - **Java 21** - Runtime
 - **Spring WebMVC** - Web support
 

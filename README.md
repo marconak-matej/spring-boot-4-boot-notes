@@ -1,16 +1,16 @@
-# Spring Boot 4.1 Notes
+# Spring Boot 4.2 Notes
 
-A comprehensive exploration of Spring Boot 4.1 features and improvements through practical examples and demonstrations.
+A comprehensive exploration of Spring Boot 4.2 features and improvements through practical examples and demonstrations.
 
 ## Overview
 
-This project serves as a practical guide to Spring Boot 4.1, containing multiple modules that each focus on different aspects of the framework.
+This project serves as a practical guide to Spring Boot 4.2, containing multiple modules that each focus on different aspects of the framework.
 
 ## Prerequisites
 
 - Java 25 or higher
 - Maven 3.8+
-- Spring Boot 4.1.0
+- Spring Boot 4.2.0
 
 ## Project Structure
 
@@ -26,7 +26,7 @@ boot-notes/
 ├── graphql/              # GraphQL API with CRUD operations and pagination
 ├── jms/                  # JMS messaging with JmsClient and embedded Artemis
 ├── kafka/                # Kafka integration with Share Groups and Testcontainers
-├── test/                 # Spring Boot 4.1 & Spring Framework 7 testing enhancements
+├── test/                 # Spring Boot 4.2 & Spring Framework 7 testing enhancements
 ├── soap/                 # SOAP Web Service with Spring-WS and contract-first development
 ├── start-up/             # Application startup lifecycle hooks and callbacks
 ├── shut-down/            # Application shutdown lifecycle hooks and callbacks
@@ -51,7 +51,7 @@ boot-notes/
 
 ### 1. Flyway Module
 
-The flyway module demonstrates Flyway database migration management with Spring Boot 4.1, showcasing versioned migrations, callbacks, and comprehensive testing.
+The flyway module demonstrates Flyway database migration management with Spring Boot 4.2, showcasing versioned migrations, callbacks, and comprehensive testing.
 
 #### Features
 - **Flyway Integration**
@@ -90,7 +90,7 @@ The flyway module demonstrates Flyway database migration management with Spring 
 
 ### 2. jOOQ Module
 
-The jooq module demonstrates Spring Boot 4.1 integration with jOOQ (Java Object Oriented Querying) for type-safe SQL database operations, combined with Flyway migrations and PostgreSQL.
+The jooq module demonstrates Spring Boot 4.2 integration with jOOQ (Java Object Oriented Querying) for type-safe SQL database operations, combined with Flyway migrations and PostgreSQL.
 
 #### Features
 - **jOOQ Type-Safe SQL**
@@ -169,7 +169,7 @@ curl -X DELETE http://localhost:8087/api/products/101
 
 ### 3. Resilience Module
 
-The resilience module demonstrates Spring Boot 4.1's enhanced resilience patterns and retry mechanisms.
+The resilience module demonstrates Spring Boot 4.2's enhanced resilience patterns and retry mechanisms.
 
 #### Features
 - **Annotation-based Retry**
@@ -233,7 +233,7 @@ curl -H "API-Version: 2.0" http://localhost:8080/api/products/456
 
 ### 5. HTTP Exchange Module
 
-The http-exchange module demonstrates Spring Boot 4.1's declarative HTTP client capabilities using `@HttpExchange` and `@ImportHttpServices`.
+The http-exchange module demonstrates Spring Boot 4.2's declarative HTTP client capabilities using `@HttpExchange` and `@ImportHttpServices`.
 
 #### Features
 - Declarative HTTP client interfaces
@@ -312,7 +312,7 @@ curl -X DELETE http://localhost:8083/api/demos/1
 
 ### 7. gRPC Module
 
-The gRPC module showcases how to create and consume gRPC services in Spring Boot 4.1 using Protocol Buffers.
+The gRPC module showcases how to create and consume gRPC services in Spring Boot 4.2 using Protocol Buffers.
 
 #### Features
 - **Protocol Buffers Integration**
@@ -337,7 +337,7 @@ The gRPC module showcases how to create and consume gRPC services in Spring Boot
 
 ### 8. GraphQL Module
 
-The graphql module demonstrates building a GraphQL API with Spring Boot 4.1, featuring full CRUD operations, pagination support, and in-memory storage.
+The graphql module demonstrates building a GraphQL API with Spring Boot 4.2, featuring full CRUD operations, pagination support, and in-memory storage.
 
 #### Features
 - **GraphQL API with Spring for GraphQL**
@@ -404,10 +404,10 @@ curl -X POST http://localhost:8080/api/messages \
 
 ### 10. Kafka Module
 
-The kafka module demonstrates Apache Kafka integration with Spring Boot 4.1, showcasing **Kafka Share Groups** (new feature), modern messaging patterns, and Testcontainers for local development.
+The kafka module demonstrates Apache Kafka integration with Spring Boot 4.2, showcasing **Kafka Share Groups** (new feature), modern messaging patterns, and Testcontainers for local development.
 
 #### Features
-- **Kafka Share Groups - New in Spring Boot 4.1**
+- **Kafka Share Groups**
   ```java
   @KafkaListener(
       topics = "${demo.kafka.topic}",
@@ -460,11 +460,11 @@ curl -X POST http://localhost:8080/api/demos \
 - **Share Groups**: Messages distributed across all instances automatically
 - **Traditional**: Each consumer group gets all messages (fan-out)
 - **Use Case**: Share Groups ideal for work queue patterns with load balancing
-- **Spring Boot 4.1**: First-class support for Kafka Share Groups (KIP-932)
+- **Spring Boot**: First-class support for Kafka Share Groups (KIP-932)
 
 ### 11. Testing Module
 
-The testing module demonstrates Spring Boot 4.1 and Spring Framework 7's testing improvements, showcasing modern testing practices with JUnit Jupiter (JUnit 5), RestTestClient with AssertJ, context lifecycle management, bean overriding, and @Nested test support.
+The testing module demonstrates Spring Boot 4.2 and Spring Framework 7's testing improvements, showcasing modern testing practices with JUnit Jupiter (JUnit 5), RestTestClient with AssertJ, context lifecycle management, bean overriding, and @Nested test support.
 
 #### Features
 - **JUnit 4 → JUnit 5 Migration**
@@ -473,7 +473,7 @@ The testing module demonstrates Spring Boot 4.1 and Spring Framework 7's testing
   - Modern `@SpringJUnitConfig` annotations
   - Spring 7 deprecates JUnit 4 support
 
-- **RestTestClient with AssertJ** (Spring Boot 4.1)
+- **RestTestClient with AssertJ** (Spring Boot 4.2)
   - Live server testing with `@SpringBootTest`
   - MockMvc-backed testing
   - Fluent AssertJ integration for readable assertions
@@ -498,7 +498,7 @@ The testing module demonstrates Spring Boot 4.1 and Spring Framework 7's testing
   - Event verification in tests
   - Simplified application event testing
 
-- **Testcontainers 2.x Integration** (Spring Boot 4.1)
+- **Testcontainers 2.x Integration** (Spring Boot 4.2)
   - `@ServiceConnection` for automatic configuration
   - Container lifecycle management
   - Zero-configuration integration tests
@@ -522,7 +522,7 @@ The testing module demonstrates Spring Boot 4.1 and Spring Framework 7's testing
 
 ### 12. SOAP Module
 
-The soap module demonstrates how to build a SOAP web service using Spring Boot 4.1 and Spring Web Services (Spring-WS). It showcases a complete contract-first CRUD service implementation for managing Demo entities using SOAP over HTTP.
+The soap module demonstrates how to build a SOAP web service using Spring Boot 4.2 and Spring Web Services (Spring-WS). It showcases a complete contract-first CRUD service implementation for managing Demo entities using SOAP over HTTP.
 
 #### Features
 - **Contract-First Development**
@@ -605,7 +605,7 @@ curl -X POST \
 
 ### 13. Startup Module
 
-The startup module demonstrates the **Spring Boot 4.1 application startup lifecycle**, showcasing the precise order in which initialization hooks, callbacks, event listeners, and runners are invoked during application bootstrap.
+The startup module demonstrates the **Spring Boot 4.2 application startup lifecycle**, showcasing the precise order in which initialization hooks, callbacks, event listeners, and runners are invoked during application bootstrap.
 
 #### Features
 - **Lifecycle Hook Execution Order**
@@ -636,7 +636,7 @@ The application runs on port **8088**.
 
 ### 14. Shutdown Module
 
-The shutdown module demonstrates the **Spring Boot 4.1 application shutdown lifecycle**, showcasing the precise order in which destruction hooks, callbacks, event listeners, and lifecycle methods are invoked during application teardown.
+The shutdown module demonstrates the **Spring Boot 4.2 application shutdown lifecycle**, showcasing the precise order in which destruction hooks, callbacks, event listeners, and lifecycle methods are invoked during application teardown.
 
 #### Features
 - **@PreDestroy** -- Jakarta annotation for local bean cleanup
@@ -655,7 +655,7 @@ The application runs on port **8089**. Press `Ctrl+C` to trigger the shutdown se
 
 ### 15. Beans Module
 
-The beans module demonstrates the **different ways beans can be created and registered** in a Spring Boot 4.1 application—covering annotation scanning, `@Import`-based registration, and programmatic/manual approaches, all exercised in a single reusable `ApplicationContext`.
+The beans module demonstrates the **different ways beans can be created and registered** in a Spring Boot 4.2 application—covering annotation scanning, `@Import`-based registration, and programmatic/manual approaches, all exercised in a single reusable `ApplicationContext`.
 
 #### Features
 - **Annotation-Based Registration**
@@ -688,7 +688,7 @@ The beans module demonstrates the **different ways beans can be created and regi
 
 ### 16. HTTP GET Module
 
-The http-get module demonstrates **4 different ways to handle HTTP GET requests** in Spring Boot 4.1 — from standard annotation-driven controllers to programmatic functional endpoints, raw servlet registration, and Spring Cloud Function.
+The http-get module demonstrates **4 different ways to handle HTTP GET requests** in Spring Boot 4.2 — from standard annotation-driven controllers to programmatic functional endpoints, raw servlet registration, and Spring Cloud Function.
 
 #### Features
 - **Annotation-Based Controller** — `@RestController` with `@GetMapping` / `@RequestMapping`
@@ -705,7 +705,7 @@ The application runs on port **8085**.
 
 ### 17. [Future Modules]
 
-_More modules will be added to demonstrate other Spring Boot 4.1 features._
+_More modules will be added to demonstrate other Spring Boot 4.2 features._
 
 ## Build and Development
 
@@ -721,7 +721,7 @@ _More modules will be added to demonstrate other Spring Boot 4.1 features._
 
 ## Version Information
 
-- Spring Boot: 4.1.0
+- Spring Boot: 4.2.0
 - Java: 25
 
 ## API Documentation

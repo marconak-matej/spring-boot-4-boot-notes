@@ -1,6 +1,6 @@
 # Beans Module
 
-The beans module demonstrates the **different ways beans can be created and registered** in a Spring Boot 4.1 application, covering annotation scanning, `@Import`-based registration, and programmatic/manual approaches—all exercised in a single reusable `ApplicationContext`.
+The beans module demonstrates the **different ways beans can be created and registered** in a Spring Boot 4.2 application, covering annotation scanning, `@Import`-based registration, and programmatic/manual approaches—all exercised in a single reusable `ApplicationContext`.
 
 ## Features
 
@@ -22,7 +22,7 @@ The beans module demonstrates the **different ways beans can be created and regi
 
 ## Technology Stack
 
-- **Spring Boot 4.1.0** - Application framework
+- **Spring Boot 4.2.0** - Application framework
 - **Java 25** - Runtime
 - **Spring WebMVC** - Web support
 

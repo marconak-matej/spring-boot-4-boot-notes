@@ -1,6 +1,6 @@
 # Spring Boot gRPC Demo Service
 
-This module demonstrates how to build a gRPC service using Spring Boot 4.1 and the official Spring gRPC dependency.
+This module demonstrates how to build a gRPC service using Spring Boot 4.2 and the official Spring gRPC dependency.
 
 ## Overview
 
@@ -15,7 +15,7 @@ This project implements a complete CRUD (Create, Read, Update, Delete) service f
 
 ## Tech Stack
 
-- **Spring Boot 4.1.0**
+- **Spring Boot 4.2.0**
 - **Spring Boot gRPC Starters** (spring-boot-starter-grpc-server, spring-boot-starter-grpc-client)
 - **Spring Boot Starter gRPC Test** (for integration testing)
 - **Protocol Buffers (proto3)**
