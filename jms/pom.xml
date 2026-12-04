@@ -35,7 +35,7 @@
             <artifactId>springdoc-openapi-starter-webmvc-scalar</artifactId>
         </dependency>
         <dependency>
-            <groupId>org.apache.activemq</groupId>
+            <groupId>org.apache.artemis</groupId>
             <artifactId>artemis-jakarta-server</artifactId>
         </dependency>
         <dependency>
