@@ -13,7 +13,7 @@ public class TestKafkaConfiguration {
     @ServiceConnection
     public ConfluentKafkaContainer kafkaContainer() {
         //noinspection resource
-        return new ConfluentKafkaContainer(DockerImageName.parse("confluentinc/cp-kafka:8.1.0"))
+        return new ConfluentKafkaContainer(DockerImageName.parse("confluentinc/cp-kafka:8.4.1"))
                 .withEnv("KAFKA_GROUP_COORDINATOR_REBALANCE_PROTOCOLS", "classic,consumer,share")
                 .withEnv("KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR", "1")
                 .withEnv("KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR", "1")
