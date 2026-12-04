@@ -21,7 +21,7 @@ boot-notes/
 ├── resilience/           # Resilience patterns and retry mechanisms
 ├── versioning/          # API versioning with Spring Framework 7
 ├── http-exchange/        # Declarative HTTP client with Spring Boot 4
-├── http-client/          # HTTP client examples (RestClient, WebClient, RestTemplate)
+├── http-client/          # HTTP client examples (RestClient, WebClient)
 ├── grpc/                 # gRPC service with Spring Boot 4 and Protocol Buffers
 ├── graphql/              # GraphQL API with CRUD operations and pagination
 ├── jms/                  # JMS messaging with JmsClient and embedded Artemis
@@ -277,8 +277,6 @@ The http-client module demonstrates different ways to make HTTP requests in Spri
 - **HTTP Client Integration Tests**
   - **RestClient** - Modern, fluent API (Spring 6.1+)
   - **WebClient** - Reactive, non-blocking client (Spring WebFlux)
-  - **RestTemplate** - Classic Spring HTTP client (maintenance mode)
-  - **TestRestTemplate** - Specialized for integration testing
 
 #### Running the HTTP Client Module
 ```bash

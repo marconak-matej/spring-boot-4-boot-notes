@@ -11,7 +11,7 @@
 
     <artifactId>http-client</artifactId>
     <name>http-client</name>
-    <description>HTTP Client Examples with RestClient, WebClient, RestTemplate</description>
+    <description>HTTP Client Examples with RestClient, WebClient</description>
 
     <dependencies>
         <dependency>

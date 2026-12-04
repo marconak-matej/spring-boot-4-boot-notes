@@ -16,7 +16,7 @@ public class OpenApiConfig {
                 .info(new Info()
                         .title("HTTP Client Demo API")
                         .description(
-                                "Demonstrates different HTTP client approaches in Spring Boot 4.1: RestClient, WebClient, and RestTemplate")
+                                "Demonstrates different HTTP client approaches in Spring Boot 4.1: RestClient and WebClient")
                         .version("1.0.0")
                         .contact(new Contact()
                                 .name("Spring Boot 4.1 Demo")

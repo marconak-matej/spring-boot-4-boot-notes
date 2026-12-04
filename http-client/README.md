@@ -33,17 +33,6 @@ This module includes comprehensive integration tests demonstrating four differen
 - Uses Project Reactor
 - Located in: `WebClientIntegrationTest.java`
 
-### 3. RestTemplate
-- Classic Spring HTTP client
-- Synchronous, blocking client
-- Still widely used but considered in maintenance mode
-- Located in: `RestTemplateIntegrationTest.java`
-
-### 4. TestRestTemplate
-- Specialized version of RestTemplate for testing
-- Automatically configured in Spring Boot tests
-- Located in: `TestRestTemplateIntegrationTest.java`
-
 ## Running the Tests
 
 ```bash
@@ -56,8 +45,6 @@ mvn test
 |--------|------|----------|--------|
 | RestClient | Synchronous | Modern Spring apps, simple HTTP calls | ✅ Recommended |
 | WebClient | Reactive | Reactive apps, high concurrency | ✅ Recommended |
-| RestTemplate | Synchronous | Legacy apps | ⚠️ Maintenance mode |
-| TestRestTemplate | Synchronous | Integration testing | ✅ Testing only |
 
 ## Features Demonstrated
 
@@ -69,5 +56,3 @@ Each test class demonstrates:
 - Deleting resources (DELETE)
 - Error handling (404 Not Found)
 - Different API patterns for each client
-
-
